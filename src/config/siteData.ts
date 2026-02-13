@@ -1,0 +1,90 @@
+export const SITE_DATA = {
+  name: "Dott.ssa Rosaria Pace",
+  fullTitle: "Consulente Tecnico di Parte (CTP) a Roma – Dott.ssa Rosaria Pace",
+  subtitle: "Psicoterapeuta",
+  description: "Consulenza Tecnica di Parte in ambito psicologico e percorsi di psicoterapia personalizzati a Roma. Competenza, riservatezza e approccio professionale.",
+  phone: "+39 333 209 2146",
+  phoneFormatted: "+39 333 209 2146",
+  address: {
+    full: "Via Ettore Giovenale, 74 – 00176 Roma (RM), Italia",
+    street: "Via Ettore Giovenale, 74",
+    cap: "00176",
+    city: "Roma (RM)",
+    country: "Italia",
+  },
+  piva: "DA INSERIRE",
+  googleMapsUrl: "https://www.google.com/maps/place/Consulente+Tecnico+di+Parte+CTP+a+Roma+-+Dott.ssa+Rosaria+Pace+Psicoterapeuta/@41.8884995,12.526979,17z/data=!3m1!4b1!4m6!3m5!1s0x132f6221a1b5c457:0xedce0cb1ad1bdc82!8m2!3d41.8884996!4d12.5318499!16s%2Fg%2F11clsg4jn_?entry=ttu&g_ep=EgoyMDI2MDIxMC4wIKXMDSoASAFQAw%3D%3D",
+  googleReviewsUrl: "https://www.google.com/search?sca_esv=33887d7ce87e6d2b&sxsrf=ANbL-n6zVVRNuC5szhE6xfnMDh522fghTw:1771011815902&q=consulente+tecnico+di+parte+rosaria+pace+roma+recensioni&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOS8abFww5m8VxoQcn6YkiYTPg5UWcGo1_AUshaJXiqOA6mU447JW1F6lnQ5swUcOWLVLz1k%3D&uds=ALYpb_l10GCIjHRJy0HcsS0HmPrkk6CJ1j5pRjxMgUVxMiX1cfejYNGaVMLLYcqGsenOFDXdriynecmMfPYrvJv0q4hZHvvtYi4CJ-gKwxDiXgNmeFEoltXanVgGPfhHCCVRyhZr8vk-xs7KB1D9soIp0hnS_2CvNA&sa=X&ved=2ahUKEwjm6reRndeSAxWF_7sIHbIfHosQ3PALegQILRAF&biw=1528&bih=732&dpr=1.25",
+  hours: "DA INSERIRE",
+  services: [
+    {
+      id: "ctp",
+      title: "Consulenza Tecnica di Parte (CTP)",
+      shortDescription: "Assistenza tecnica qualificata in ambito psicologico durante procedimenti giudiziari civili e penali.",
+      longDescription: "Il servizio di Consulenza Tecnica di Parte (CTP) offre un supporto professionale qualificato nell'ambito di procedimenti giudiziari che richiedono una valutazione psicologica. Il Consulente Tecnico di Parte affianca il proprio assistito, analizzando la documentazione tecnica, partecipando alle operazioni peritali e redigendo relazioni a supporto della posizione processuale. L'intervento si svolge nel rispetto delle norme deontologiche e delle procedure previste dall'ordinamento.",
+      icon: "Scale",
+    },
+    {
+      id: "supporto-tecnico",
+      title: "Supporto e valutazione tecnica",
+      shortDescription: "Analisi di perizie psicologiche e redazione di relazioni tecniche a supporto della posizione dell'assistito.",
+      longDescription: "Il servizio comprende l'analisi e la valutazione critica di consulenze tecniche d'ufficio (CTU) e di perizie psicologiche, con l'obiettivo di evidenziare eventuali criticità metodologiche e fornire un parere tecnico alternativo. Viene redatta una relazione dettagliata a supporto delle esigenze del proprio assistito.",
+      icon: "FileText",
+    },
+    {
+      id: "psicoterapia",
+      title: "Psicoterapia individuale",
+      shortDescription: "Percorsi terapeutici personalizzati per il benessere psicologico e la crescita personale.",
+      longDescription: "La psicoterapia individuale prevede un percorso personalizzato volto alla comprensione e alla gestione delle difficoltà emotive, relazionali e comportamentali. L'approccio terapeutico viene calibrato sulle specifiche esigenze della persona, in un contesto di ascolto, riservatezza e rispetto.",
+      icon: "Heart",
+    },
+    {
+      id: "sostegno",
+      title: "Percorsi di sostegno psicologico",
+      shortDescription: "Supporto professionale per affrontare momenti di difficoltà e transizioni di vita.",
+      longDescription: "I percorsi di sostegno psicologico offrono un accompagnamento professionale durante momenti di particolare difficoltà, come transizioni di vita, lutti, separazioni o situazioni di stress. L'obiettivo è favorire l'elaborazione emotiva e il recupero del benessere personale.",
+      icon: "Users",
+    },
+    {
+      id: "colloqui",
+      title: "Colloqui clinici e orientamento",
+      shortDescription: "Colloqui di valutazione per comprendere le proprie esigenze e individuare il percorso più adeguato.",
+      longDescription: "I colloqui clinici e di orientamento rappresentano un primo momento di incontro e valutazione, finalizzato a comprendere le esigenze della persona e a individuare il percorso professionale più idoneo. Il colloquio si svolge in un ambiente riservato e accogliente.",
+      icon: "BookOpen",
+    },
+  ],
+  strengths: [
+    { title: "Competenza specialistica", description: "Formazione avanzata e aggiornamento continuo in ambito psicologico-forense e psicoterapeutico.", icon: "Award" },
+    { title: "Riservatezza", description: "Massima tutela della privacy e gestione riservata di ogni informazione personale e processuale.", icon: "Shield" },
+    { title: "Approccio personalizzato", description: "Ogni intervento è calibrato sulle specifiche esigenze della persona e del contesto.", icon: "User" },
+    { title: "Esperienza forense", description: "Consolidata esperienza nella consulenza tecnica in ambito giudiziario e nella collaborazione con studi legali.", icon: "Briefcase" },
+  ],
+  faq: [
+    {
+      question: "Cos'è la Consulenza Tecnica di Parte (CTP)?",
+      answer: "La Consulenza Tecnica di Parte (CTP) è un'attività professionale svolta da uno psicologo o psicoterapeuta che assiste una delle parti coinvolte in un procedimento giudiziario. Il CTP analizza la documentazione, partecipa alle operazioni peritali disposte dal giudice e redige una relazione tecnica a supporto del proprio assistito.",
+    },
+    {
+      question: "Quando è utile rivolgersi a un Consulente Tecnico di Parte?",
+      answer: "È consigliabile rivolgersi a un CTP ogni volta che in un procedimento giudiziario — civile o penale — sia disposta una consulenza tecnica d'ufficio (CTU) in ambito psicologico. La presenza di un proprio consulente garantisce una valutazione indipendente e la tutela dei propri interessi.",
+    },
+    {
+      question: "Come si svolge il primo colloquio?",
+      answer: "Il primo colloquio è un incontro conoscitivo durante il quale vengono raccolte le informazioni necessarie per comprendere la situazione e definire le modalità di intervento più appropriate. Si svolge in un ambiente riservato e dura generalmente dai 45 ai 60 minuti.",
+    },
+    {
+      question: "Quali sono le aree di intervento?",
+      answer: "Le principali aree di intervento comprendono la consulenza tecnica di parte in ambito psicologico, la psicoterapia individuale, i percorsi di sostegno psicologico e i colloqui clinici di orientamento. Ogni intervento è personalizzato sulle esigenze specifiche della persona.",
+    },
+    {
+      question: "Come posso prenotare un appuntamento?",
+      answer: "È possibile prenotare un appuntamento contattando lo studio telefonicamente al numero +39 333 209 2146. Il personale fornirà tutte le informazioni necessarie e proporrà le disponibilità orarie.",
+    },
+  ],
+  reviews: {
+    rating: 5,
+    ratingText: "Valutazione media: 5 su 5",
+    aboveText: "Professionalità e competenza riconosciute dai pazienti",
+    belowText: "Le valutazioni riflettono l'esperienza dei pazienti con i servizi offerti dallo studio.",
+  },
+};
